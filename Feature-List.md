@@ -20,5 +20,5 @@
 * Logged in users will be able to delete their showrooms
 * Logged in users will be able to edit their showrooms
 
-##BONUS FEATURES
+## BONUS FEATURES
 * Users will be able to use a search bar to find specific images of cars
