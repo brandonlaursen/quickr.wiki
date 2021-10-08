@@ -1,4 +1,8 @@
-Welcome to the quickr wiki!
+# Welcome to the quickr wiki!
 
-[Database Schema](https://github.com/brandonlaursen/quickr/wiki/Database-Schema)
+
+## [Feature List](https://github.com/brandonlaursen/quickr/wiki/Feature-List)
+
+
+## [Database Schema](https://github.com/brandonlaursen/quickr/wiki/Database-Schema)
 
