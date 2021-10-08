@@ -8,7 +8,6 @@
 * Logged in users will be able to upload images
 * Logged in users can delete images they've uploaded
 * Users can view images of cars
-* Users can view other users images of cars
 
 ## 3. Leave Comments 
 * Logged in users will be able to leave comments
